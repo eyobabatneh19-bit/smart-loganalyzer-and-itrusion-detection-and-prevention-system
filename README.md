@@ -1,0 +1,2 @@
+# smart-loganalyzer-and-itrusion-detection-and-prevention-system
+SLAID is a real-time, ML-driven system protecting web servers from SQLi, XSS, and DoS. It replaces static rules with a Random Forest model trained on CSIC 2010. By "tailing" live Apache logs, it extracts features and decodes payloads. High-confidence threats trigger automated IP blocking, while a React dashboard lets admins manage incidents.
